@@ -1,0 +1,21 @@
+:root {
+  --green: hsl(75, 94%, 57%);
+  --gray-700: hsl(0, 0%, 20%);
+  --gray-800: hsl(0, 0%, 12%);
+  --gray-900: hsl(0, 0%, 8%);
+  --white: hsl(0, 0%, 100%);
+
+  --main-font: 'Inter', Arial, sans-serif;
+  --font-size-base: 14px;
+  --line-height-base: 1.5;
+
+  --font-weight-400: 400;
+  --font-weight-700: 700;
+
+  --spacing-50: 4px;
+  --spacing-100: 8px;
+  --spacing-150: 12px;
+  --spacing-200: 16px;
+  --spacing-300: 24px;
+  --spacing-500: 40px;
+}

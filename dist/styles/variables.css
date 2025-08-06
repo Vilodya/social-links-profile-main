@@ -6,10 +6,16 @@
   --white: hsl(0, 0%, 100%);
 
   --main-font: 'Inter', Arial, sans-serif;
-  --main-font-size: 14px;
+  --font-size-base: 14px;
+  --line-height-base: 1.5;
 
-  /* --spacing-50: 4px;
+  --font-weight-400: 400;
+  --font-weight-700: 700;
+
+  --spacing-50: 4px;
   --spacing-100: 8px;
   --spacing-150: 12px;
-  --spacing-300: 24px; */
+  --spacing-200: 16px;
+  --spacing-300: 24px;
+  --spacing-500: 40px;
 }

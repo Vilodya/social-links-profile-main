@@ -31,7 +31,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [solution URL](https://github.com/Vilodya/social-links-profile-main)
-- Live Site URL: [live site](https://your-live-site-url.com)
+- Live Site URL: [live site](https://vilodya.github.io/social-links-profile-main/)
 
 ## My process
 
@@ -51,7 +51,7 @@ I realized that I need to learn assemblers like Vite and do everything automatic
 
 ### Useful resources
 
-- [Example resource 1](https://sass-lang.com/guide/) - I learned the basics of Sass.
+- [Guide](https://sass-lang.com/guide/) - I learned the basics of Sass.
 
 ## Author
 

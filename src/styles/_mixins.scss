@@ -1,20 +1,28 @@
-@mixin text-preset-1 {
+@mixin text-base {
   font-family: var(--main-font);
+  line-height: var(--line-height-base);
+  color: var(--white);
+}
+
+@mixin text-preset-1 {
+  @include text-base;
   font-weight: var(--font-weight-700);
   font-size: 24px;
-  line-height: var(--line-height-base);
 }
 
 @mixin text-preset-2 {
-  font-family: var(--main-font);
+  @include text-base;
   font-weight: var(--font-weight-400);
   font-size: var(--font-size-base);
-  line-height: var(--line-height-base);
 }
 
 @mixin text-preset-2-bold {
-  font-family: var(--main-font);
+  @include text-base;
   font-weight: var(--font-weight-700);
   font-size: var(--font-size-base);
-  line-height: var(--line-height-base);
+}
+
+@mixin text-preset-2-bold-accent {
+  @include text-preset-2-bold;
+  color: var(--green);
 }

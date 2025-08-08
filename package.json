@@ -4,7 +4,8 @@
   "description": "![Design preview for the Social links profile coding challenge](./preview.jpg)",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "sass": "sass src/styles/main.scss dist/styles/main.css --no-source-map --style=expanded",
+    "sass:watch": "sass --watch src/styles/main.scss:dist/styles/main.css --no-source-map --style=expanded"
   },
   "repository": {
     "type": "git",
@@ -16,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/Vilodya/social-links-profile-main/issues"
   },
-  "homepage": "https://github.com/Vilodya/social-links-profile-main#readme"
+  "homepage": "https://github.com/Vilodya/social-links-profile-main#readme",
+  "devDependencies": {
+    "sass": "^1.90.0"
+  }
 }
